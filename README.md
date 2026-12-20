@@ -1,6 +1,8 @@
 # Updater tool for Portable 64 bit AutoHotkey.exe files
 It updates those renamed copies of AutoHotkey.exe.
 
+![screenshot of updater tool](https://i.imgur.com/h53NvHU.png)
+
 From the on-board help...
 
 WHAT THIS TOOL DOES
